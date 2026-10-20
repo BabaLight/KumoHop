@@ -1,0 +1,45 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/scoundrel",
+      "destination": "https://games.kumohop.com/outcrawl",
+      "permanent": true
+    },
+    {
+      "source": "/scoundrel/(.*)",
+      "destination": "https://games.kumohop.com/outcrawl",
+      "permanent": true
+    },
+    {
+      "source": "/outcrawl",
+      "destination": "https://games.kumohop.com/outcrawl",
+      "permanent": true
+    },
+    {
+      "source": "/outcrawl/(.*)",
+      "destination": "https://games.kumohop.com/outcrawl",
+      "permanent": true
+    },
+    {
+      "source": "/games",
+      "destination": "https://games.kumohop.com",
+      "permanent": true
+    },
+    {
+      "source": "/games/(.*)",
+      "destination": "https://games.kumohop.com",
+      "permanent": true
+    },
+    {
+      "source": "/game",
+      "destination": "https://games.kumohop.com",
+      "permanent": true
+    },
+    {
+      "source": "/game/(.*)",
+      "destination": "https://games.kumohop.com",
+      "permanent": true
+    }
+  ]
+}

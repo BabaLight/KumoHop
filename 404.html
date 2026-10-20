@@ -373,6 +373,7 @@
 
       <div class="nav-links">
         <a href="index.html">Home</a>
+        <a href="https://games.kumohop.com" target="_blank" rel="noopener noreferrer">Games ↗</a>
         <a href="index.html#projects">Projects</a>
         <a href="index.html#contact">Contact</a>
       </div>
@@ -415,5 +416,13 @@
 
   </div>
 
+  <script>
+    const path = window.location.pathname.toLowerCase();
+    if (path.includes('scoundrel') || path.includes('outcrawl')) {
+      window.location.replace('https://games.kumohop.com/outcrawl');
+    } else if (path.includes('games') || path.includes('game')) {
+      window.location.replace('https://games.kumohop.com');
+    }
+  </script>
 </body>
 </html>
